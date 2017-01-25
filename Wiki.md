@@ -1,1 +1,4 @@
-UML Class Diagram![](Assignment/Documentation/Screen Shot 2017-01-25 at 1.57.19 PM.png)
+WIKI PAGE
+
+UML Class Diagram
+![UML](https://github.com/msirisha127/Assignment/blob/master/Documentation/Screen%20Shot%202017-01-25%20at%201.57.19%20PM.png)
