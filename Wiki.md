@@ -19,4 +19,7 @@ Closed Issues
 ![ClosedIssues](https://github.com/msirisha127/Assignment/blob/master/Documentation/Screen%20Shot%202017-01-25%20at%2011.36.36%20AM.png)
 
 UML Class Diagram
+
+Using Chat Application, Users can communicate with friends or in a group and can exchange media like images, video and location.
+ 
 ![UML](https://github.com/msirisha127/Assignment/blob/master/Documentation/Screen%20Shot%202017-01-25%20at%201.57.19%20PM.png)
